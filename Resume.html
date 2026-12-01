@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сергей — Резюме</title>
+<style>
+  :root { --navy:#1b2a4e; --blue:#2f73b7; --text:#333; --bg:#e9e9e9; --paper:#fff; }
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); font-family:"Times New Roman",Times,serif; color:var(--text); font-size:11pt; line-height:1.28; }
+  .page { width:210mm; min-height:297mm; margin:12px auto; background:var(--paper); position:relative; padding:0 11mm 14mm; box-shadow:0 0 6px rgba(0,0,0,.25); overflow:hidden; }
+  .page::after { content:""; position:absolute; left:11mm; right:11mm; bottom:8mm; border-top:1px solid var(--blue); }
+  .page.p2::after { display:none; }
+  header { background:var(--navy); margin:0 -11mm; padding:7mm 11mm 5mm; color:#fff; }
+  header h1 { margin:0 0 4mm; font-size:21pt; letter-spacing:.14em; font-weight:700; }
+  .contacts { font-family:Calibri,Arial,sans-serif; font-size:8.5pt; display:flex; gap:0; flex-wrap:wrap; align-items:center; }
+  .contacts span.sep { margin:0 3mm; opacity:.6; }
+  .contacts u { text-decoration:underline; }
+  .contacts b { font-weight:700; }
+  h2 { font-size:10.5pt; letter-spacing:.1em; text-transform:uppercase; color:var(--navy); margin:6.5mm 0 2.5mm; padding-bottom:1mm; border-bottom:1px solid var(--blue); font-weight:700; }
+  p { margin:0 0 2mm; }
+  h3 { font-size:10.5pt; color:var(--navy); margin:2.5mm 0 1mm; font-weight:700; }
+  h3 span { margin-right:2mm; }
+  ul { list-style:none; margin:0 0 1mm; padding:0; }
+  li { position:relative; padding-left:6mm; margin:0 0 .7mm; }
+  li::before { content:"▪"; position:absolute; left:1.5mm; color:var(--blue); font-size:8pt; top:.5pt; }
+  .gap { height:5mm; }
+  @media print {
+    body { background:none; }
+    .page { margin:0; box-shadow:none; width:auto; height:297mm; page-break-after:always; }
+    .page:last-child { page-break-after:auto; }
+  }
+  @media (max-width: 800px) { .page { width:100%; margin:0 0 8px; } }
+</style>
+</head>
+<body>
+
+<div class="page">
+  <header>
+    <h1>СЕРГЕЙ</h1>
+    <div class="contacts">
+      <u>Брянск</u><span>, Москва</span><span class="sep">|</span>
+      <span>Готов к удалённой работе</span><span class="sep">|</span>
+      <b>Telegram @k111la , mail: gimmework@proton.me</b>
+    </div>
+  </header>
+
+  <h2>О себе</h2>
+  <p>Опыт в киберразведке и OSINT: сбор и верификация данных из открытых, закрытых источников, анализ крипто транзакций, мониторинг профильных форумов даркнета, подготовка аналитических справок для расследований. Работа с документами и базами данных разного рода доступа в режимной среде. Два года администрирования, сети крупных Telegram-сообществ.</p>
+
+  <h2>Опыт работы</h2>
+  <h3><span>2025–2026</span> Срочная служба в федеральном органе.</h3>
+  <ul>
+    <li>OSINT и киберразведка: сбор, корреляция и верификация данных из открытых и закрытых источников.</li>
+    <li>Работа со специализированными OSINT-платформами и аналитическими системами.</li>
+    <li>GeoSpy на постоянной основе для выявления координат.</li>
+    <li>Опыт с alltracker, с физ.устройствами и удаленно. RAT в лабораторной среде.</li>
+    <li>Мониторинг даркнета и профильных форумов, связанных со сторонним ПО.</li>
+    <li>Анализ криптовалютных транзакций, трассировка кошельков, выявление признаков финансовых махинаций физических лиц с использованием популярных инструментов.</li>
+    <li>Работа со специализированными базами данных.</li>
+    <li>Подготовка аналитических материалов.</li>
+  </ul>
+
+  <h3><span>2024</span> Саппорт в чатах рекламного брокера</h3>
+  <ul>
+    <li>Разбор предложений, обработка обратной связи.</li>
+    <li>Контроль размещение и отчетность.</li>
+    <li>Консультации клиентов по рекламе и настройке таргетированных кампаний.</li>
+    <li>Работа с обращениями в реальном времени.</li>
+  </ul>
+
+  <h3><span>2022–2024</span> Администратор и владелец сети Telegram-каналов</h3>
+  <ul>
+    <li>Полное ведение двух каналов, 230K и 160K подписчиков.</li>
+    <li>Модерация контента, обработка жалоб, борьба со спамом и ботами.</li>
+    <li>Работа с рекламодателями, настройка размещений.</li>
+  </ul>
+
+  <div class="gap"></div>
+  <h2>Образование</h2>
+  <p>Среднее специальное: медицинский брат, ассистент стоматолога.</p>
+  <p>Дополнительное: самоподготовка в сфере информационной безопасности.</p>
+
+  <div class="gap"></div>
+  <h2>Инструменты и навыки</h2>
+  <ul>
+    <li>Phoneinfoga, Ignorant, Maigret, Blackbird, Holehe, GHunt, GeoSpy SpiderFoot, TGStat, популярный пул публичных осинт ботов по типу Шерлока для основы отчета.</li>
+    <li>Крипто сфера: Patharscan, TXFetch</li>
+    <li>Подготовка аналитических справок и отчётов</li>
+    <li>Поддержка пользователей, работа с обращениями и конфликтными ситуациями</li>
+    <li>Стрессоустойчивость, грамотная письменная речь, обучаемость</li>
+  </ul>
+</div>
+
+<div class="page p2">
+  <h2 style="margin-top:10mm">Дополнительно</h2>
+  <ul>
+    <li>Готов к удалённой работе. Опыт в социальной инженерии для достижения целей в легальном поле.</li>
+    <li>Пентест опыт: в роли red team, стресс-тест на фиксированный пул сайтов и ip исключительно в легальном ключе 23-24г.</li>
+    <li>Владение знаниями в ddos сфере, ботнет, создание инструментария для определенных целей и задач в лабораторной среде. 2026г.</li>
+    <li>Прохожу комнаты в tryhackme и hackthebox.</li>
+    <li>Быстро обучаюсь, готов подстроиться под ваши задачи, спокойно владею ИИ для обучения и вайб-кодинга.</li>
+  </ul>
+</div>
+
+</body>
+</html>
